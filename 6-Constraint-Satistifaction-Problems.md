@@ -1,0 +1,1 @@
+Nam-ı diğer CSP problemleri daha hayattan probmlemler. 
