@@ -2,4 +2,14 @@ Nam-ı diğer CSP problemleri daha hayattan probmlemler. Şu ana kadar search pr
 
 ![](https://github.com/EmreOzkose/AI-notes/blob/master/images/ch6/1.png)
 
-Şimdi bir örnek üzerinden gidelim. 
+Şimdi bir örnek üzerinden gidelim. Problemimiz map coloring problemi olarak biliniyor. Kısaca haritadaki her bir şehri komşular aynı renkte olmamak üzere boyamak lazım.
+
+![](https://github.com/EmreOzkose/AI-notes/blob/master/images/ch6/2.png)
+
+Yukarıda 3 önemli şeyden bahsetmiştik: Değişkenler, domain'ler ve constraint'ler. 
+- Değişkenler her bir  şehir.
+- Domains: {yeşil, mavi, kırmızı}.
+- Constraints : komşular farklı renkte olacak.
+
+
+
